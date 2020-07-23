@@ -66,6 +66,8 @@ In terms of design Nivo was the most appealing from the list of six that we init
 ### 👨‍⚖️ The Verdict
 ## ✌️ [Victory](https://formidable.com/open-source/victory/)
 ### 💭 Initial Thoughts
+Upon reading up on Victory it seems promising - although it's not the most popular nor the most reviewed (about 1 in 16 people give it a star on github)
+it has many features including a candlestick, cursor, zoom, and brush container. However, it does not include heat maps which can be [visually appealing](https://finviz.com/map.ashx?t=sec). As an aside, it has a healthy contribution/maintenance pulse 
 ### 📚 Documentation
 ### 👪 Community
 ### 📊 Features
