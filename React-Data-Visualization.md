@@ -71,10 +71,23 @@ it has many features including a candlestick, cursor, zoom, and brush container.
 
 
 ### 📚 Documentation
+While playing around with the library, the documentation seemed to contain most of the information. However, the documentation didn't seem particularly easy to look around. If we were to proceed, we would need to sit the team down and read through the documentation to have a firm grasp rather than a find-as-you-go approach. 
+
+
 ### 👪 Community
+Searching for certain keywords (ie. scale is not aligned victory js) did not turn up any stackoverflow posts but instead their website and very small number of github issues. Overall, the community does not seem very active (ie. my personal stance is that it is used with personal projects rather than commercially). 
+
+
 ### 📊 Features
+The key feature (ie. combining chart types) works. Kind of? 😨. Victory's library requires you wrap the individual components of the chart into a VictoryChart component, therefore (theoretically, didn't try it) you could combine all the Victorian chart types into one plot. Also, the XXXContainers mentioned in the initial thoughts turns out to be events/display when you hover over such as being able to select parts of the graph, etc. At this point, I believe that most of the functionality we desire could be implemented using Victory ⚠️ with the caveat being most of it would have to be configured on our own (ie. mouseevents, saving the chart, axis scaling/axis naming etc). 
+
 ### 👚 Design
+The design is horrid. Just go to their website. It is absolutely horrific. I'm scared to check out the libraries that got a lower rating than this. They offer "themes" which seemed hopeful as they had an ambitious link to "[see all themes](https://formidable.com/open-source/victory/docs/victory-theme)"  (it's just the color scheme that is noticeable). For those lazy to click on the link, there is literally 2 - grey scale (default) and material. 
+
+ 
 ### 👨‍⚖️ The Verdict
+Victory seems like a boil-yellow-snow resort for us. It has the capability for us to implement the features that we would like but even that is very bare bone. Just in case I did not make it clear - the design is last-minute rushed 3 A.M. Victorian-themed PPT on Notepad style. Honestly, I reckon I could do better on Paint with my foot. One envious feature is the Native - ie. it is the same in React Native. But... not sure if that's worth the sacrifice ☠️ . Seriously - go check it out but I must warn you - have an eBay page open for new set of eyes that didn't see Victory. 
+
 ## 🚗 [React-Vis](https://uber.github.io/react-vis/)
 ### 💭 Initial Thoughts
 ### 📚 Documentation
