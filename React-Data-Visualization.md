@@ -67,7 +67,9 @@ In terms of design Nivo was the most appealing from the list of six that we init
 ## ✌️ [Victory](https://formidable.com/open-source/victory/)
 ### 💭 Initial Thoughts
 Upon reading up on Victory it seems promising - although it's not the most popular nor the most reviewed (about 1 in 16 people give it a star on github)
-it has many features including a candlestick, cursor, zoom, and brush container. However, it does not include heat maps which can be [visually appealing](https://finviz.com/map.ashx?t=sec). As an aside, it has a healthy contribution/maintenance pulse 
+it has many features including a candlestick, cursor, zoom, and brush container. However, it does not include heat maps which can be [visually appealing](https://finviz.com/map.ashx?t=sec). As an aside, it has a healthy contribution/maintenance pulse and a on-average number of bugs. However, it ranks low on the size and aesthetic score coming in at 116.7KB with 25 dependencies, and an average score of 4.7 on a scale of 1-6 (1 being best, 6 being worst) respectively. In addition, the website is well documented however it makes your eyes squint because of the tacky color scheme as well as the 5th-grade-make-an-antique-letter-by-putting-in-oven type card aesthetic. 
+
+
 ### 📚 Documentation
 ### 👪 Community
 ### 📊 Features
