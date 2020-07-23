@@ -48,6 +48,10 @@ Please stay tuned 🎵 for my findings, I will slowly report my findings 🔍  o
 
 ## 📀  [Nivo](https://nivo.rocks/)
 ### 💭 Initial Thoughts
+
+In terms of design Nivo was the most appealing from the list of six that we initially considered. However, upon searching for the ability to compose a graph with multiple chart types we were disappointed. There was a [github issue with follow-up and examples](https://github.com/plouc/nivo/issues/139)however, from the sandbox they provided we were not impressed. Hopefully upon our experimentation we can get better examples 🤞. Another point against Nivo upon initial glance is that there are not many financial graphs supported. At the time of writing, we have no plans to include financial graphs - however we are a financial website after all... so who knows 🤷.
+
+
 ### 📚 Documentation
 ### 👪 Community
 ### 📊 Features
