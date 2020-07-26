@@ -123,9 +123,19 @@ Victory seems like a boil-yellow-snow resort for us. It has the capability for u
 
 ## 🚗 [React-Vis](https://uber.github.io/react-vis/)
 ### 💭 Initial Thoughts
-### 📚 Documentation
-### 👪 Community
-### 📊 Features
-### 👚 Design
-### 👨‍⚖️ The Verdict
+React-Vis is a graphing library made and maintained by a dedicated team in Uber. Therefore, as expected the contribution pulse is the healthiest and most active one of the graphing libraries discussed here (by a large margin). Moreover, upon first glance it includes the highest number of charts spanning different use cases. However, it does rank very low (only 2nd from last) on the UX scale.
 
+### 📚 Documentation
+No beating around the bush here - the documentation is absolutely horrific. Think 1st year intern on second day of work writing documentation on the firm's entire code base style. There is no clear path to reach a certain target. Once again similar to Victory if we were to pursue this library we would have to sit down the entire dev team and go through the documentation. 
+
+### 👪 Community
+Using the common searches used to test the community aspect of previous libraries failed for React-vis. It does not appear to have an active github issue or a stackoverflow community behind react-vis.
+
+### 📊 Features
+This may come as a disappointment to the reader - however going through and attempting to figure out their labyrinth of a documentation was too frustrating. However, it appears to have the same ownership-lease relationship as Rechart meaning that composed graph types were most definitely possible.
+
+### 👚 Design
+You don't have to be a UX expert to understand the base UX provided by react-vis is not top-of-the-line. It's something I could have made when I was 5 with a whiteboard. 
+
+### 👨‍⚖️ The Verdict
+React-vis has a paid, dedicated team supporting and maintaining the library. That being said, I was tempted to find out what this team was being paid - perhaps peanuts? Perhaps they have an internal documentation site they use at Uber because their site as is was horrid. Give it more time, and also some pennies thrown at Uber to keep it out of bankruptcy this may turn out to be a really great library. At this time and for any foreseeable future, this is not a library I could recommend. It has promise, but that's not what we are looking for. 
