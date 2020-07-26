@@ -53,10 +53,22 @@ In terms of design Nivo was the most appealing from the list of six that we init
 
 
 ### 📚 Documentation
+
+The documentation is so far the best I have seen. It is interactive with toggle buttons to be able to quickly visualize what each attribute does to the display of the graph. In addition, it is easy and quick to guide yourself to the resource you need on the current page.
+
 ### 👪 Community
+Once again, the community seems fairly active and quick google searches of problems we might encounter have shown responses. However, it does not seem to show as many stackoverflow posts as Recharts, but a fairly active github issue thread.
+
 ### 📊 Features
+From the list, Nivo has many graphs include Sankey Diagrams (commonly used to show the change in data flow over time, map diagrams, gene diagrams, etc. While impressive, it lacks the feature we envy the most which is a composite graph function. From following the [github issue related to composed chart types](https://github.com/plouc/nivo/issues/139) it does not appear as though there is a "clean" or ingrained solution to a composed chart type. Perhaps they will add it to support it in the future 🤞 - as of now no luck.
+
 ### 👚 Design
+The design is great, the UI is great. It appears to be very fluid and is responsive to the change in web browser. On the scale that the author introduced it ranked the #1 (2.1 on the same scale - ie. 1 is highest, 6 is lowest). 
+
+
 ### 👨‍⚖️ The Verdict
+The UX is there, the number of chart types is there, community, maintenance, documentation, and is fairly light weight it misses a crucial and deal-breaking functionality for us. Therefore, although it is heart breaking for me to say 💔 I do not think we should proceed with this library. Perhaps we can keep an eye out for future updates (unlikely? as the linked github issue was opened early 2018 and still nothing on the site) and have a further discussion to transition. At the current state, my verdict is to discontinue the path to Nivo. 
+
 ## 📉 [Rechart](https://recharts.org/en-US/)
 ### 💭 Initial Thoughts
 
