@@ -44,8 +44,6 @@ Although Nivo and Recharts were the leaders in terms of UX and overall design, N
 * Overall frustration/satisfaction with prototyping
 * Design & Overall look into web application
 
-Please stay tuned 🎵 for my findings, I will slowly report my findings 🔍  over the course of the next couple of days
-
 ## 📀  [Nivo](https://nivo.rocks/)
 ### 💭 Initial Thoughts
 
