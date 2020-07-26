@@ -59,8 +59,16 @@ In terms of design Nivo was the most appealing from the list of six that we init
 ### 👨‍⚖️ The Verdict
 ## 📉 [Rechart](https://recharts.org/en-US/)
 ### 💭 Initial Thoughts
+
+Recharts was most popular in terms of the number of downloads by a large margin. However the author of the blog post I am basing most of my research around attributes this to SEO optimization as they are the first "hits" when searching for react graph (try it yourself). That being said, I am expecting good community support in terms of stackoverflow posts and github issues. However, their contribution pulse is discouraging and couple that with a bug % of 1 in 376 (slightly lower than Victory's 1 in 333) suggests that we may find a trail-ending bug of our graphing journey. One encouraging factor is that it ranks 2.4 on design (1 being highest, 6 being lowest - for reference the highest rated was Nivo coming in at 2.1). 
+
+
 ### 📚 Documentation
 ### 👪 Community
+
+After a couple of "odd" error searches on google, I saw an encouraging number of github issues as well as stackoverflow posts. As mentioned in the initial thoughts - due to its popularity there is an active number of posts specific to the library. 
+
+
 ### 📊 Features
 ### 👚 Design
 ### 👨‍⚖️ The Verdict
