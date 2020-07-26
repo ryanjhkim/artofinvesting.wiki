@@ -64,14 +64,27 @@ Recharts was most popular in terms of the number of downloads by a large margin.
 
 
 ### 📚 Documentation
+
+The documentation is not anything to write home about. However, it is very similar to most other libraries and contains information in a readily available state for most of our use-cases.
+
+
 ### 👪 Community
 
 After a couple of "odd" error searches on google, I saw an encouraging number of github issues as well as stackoverflow posts. As mentioned in the initial thoughts - due to its popularity there is an active number of posts specific to the library. 
 
 
 ### 📊 Features
+
+Aforementioned, Rechart does not have any "special" financial graphs such as a candlestick, however most of the features that we crave do exist. Examples are on-hover events (showing the data points), custom labels, and most importantly composed charts. 
+
 ### 👚 Design
+
+Design is clean and sleek. My personal favorite, nothing for it to be the choosing factor, is that the graph has a re-drawing animation upon loading/re-loading. The color scheme once again is nothing jaw-dropping but we can always customize our own colors.
+
+ 
 ### 👨‍⚖️ The Verdict
+A solid library with limited-but very supported functionality that we desire. The design is modern, and in-seam with our overall UI theme. Unless Nivo or React-Vis turn eye-opening design and functionality, this appears to be the current winner (not settling btw, it's not bad).
+
 ## ✌️ [Victory](https://formidable.com/open-source/victory/)
 ### 💭 Initial Thoughts
 Upon reading up on Victory it seems promising - although it's not the most popular nor the most reviewed (about 1 in 16 people give it a star on github)
